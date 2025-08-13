@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webbkontakt</title>
+    <link rel="stylesheet" href="stilmall.css">
+    <link rel="stylesheet" href="mediaquery.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Lexend:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css" />
+</head>
+<body>
+    <div class="bakgrundssektion">
+    <div class="overlay"></div>
+    <header id="myHeader">
+        <button id="meny-knapp" class="hamburgermeny">☰</button>
+        <a href="index.html" class="logo">
+            <img src="bilder/logo.png">
+        </a>
+        <div id="meny">
+            <nav>
+                <ul>
+                    <a href="index.html" class="hem"><li>Hem</li></a>
+                    <a href="erbjudanden.html"><li>Erbjudanden</li></a>
+                    <a href="referenser.html"><li>Referenser</li></a>
+                    <a href="omoss.html"><li>Om oss</li></a>
+                    <a href="boka.html" class="boka"><li class="boka">Boka tid</li></a>
+                </ul>
+            </nav>
+            
+        </div>
+        <div class="sprak-dropdown">
+            <button class="dropdown-knapp" id="langBtn">
+                <span class="fi fi-se"></span> Svenska
+            </button>
+            <ul class="dropdown-lista" id="langList">
+                <li><a href="#" data-lang="en"><span class="fi fi-us"></span> English</a></li>
+            </ul>
+        </div>
+    </header>
+    <div class="content"></div>
+    
+    <div class="container">
+        <div class="welcome">
+            <h2 data-i18n="intro">Vi skapar en perfekt hemsida till dig och ditt företag</h2>
+            <h2 class="stortext" data-i18n="stortext">Få <span id="gratis">gratis</span> tips först</h2>
+            <a href="boka.html"></a>
+        </div>
+        
+    </div>
+    
+    </div>
+    <div class="bakgrund">
+        <div class="skaffa fade-in">
+            <h1 data-i18n="welcome fade-in" >Skaffa din proffisionella <br> hemsida hos oss</h1>
+            <a href="boka.html" class="boka-knapp">Boka tid</a>
+        </div>
+    </div>
+    
+    <div class="element1">
+            <div class="column1 fade-in">
+                <h3>Vi hjälper dig nå dina drömmar</h3>
+                <p>
+                    Med vår hjälp kan er verksamhet synas för hela internet och 
+                    dra in många besökare. Vi erbjuder skapandet av all kod från grunden, 
+                    uppdatteringar av information, hög synlighet när kunder googlar efter det
+                    ni erbjuder. Hjälp att annonsera och marknadsföra er hemsida kan vi också
+                    hjälpa till med vid behov.
+                </p>
+                <p>
+                    Ser fram emot att driva er verksamhet till högre höjder med en extra snygg
+                    hemsida!
+                </p>
+            </div>
+            <div class="column2 fade-in">
+                <img src="bilder/samtal.jpg" class="samtal">
+            </div>
+    </div>
+    <div class="bakgrund" id="bakgrund-social">
+        <div class="social fade-in">
+            <a href="https://tiktok.com"><img src="bilder/tiktok.png"></a>
+            <a href="https://facebook.com"><img src="bilder/facebook.webp"></a>
+        </div>
+    </div>
+    </div>
+    
+        
+    <footer class="ref-footer">
+        <div class="footer-columns">
+            <div class="footer-column1">
+                <nav>
+                    <ul>
+                        <h3>Meny</h3>
+                        <a href="erbjudanden.html"><li>Erbjudanden</li></a>
+                        <a href="referenser.html"><li>Referenser</li></a>
+                        <a href="omoss.html"><li>Om oss</li></a>
+                        <a href="boka.html"><li>Boka tid</li></a>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-column2">
+                <nav>
+                    <ul>
+                        <h3>Sociala medier</h3>
+                        <a href="https://facebook.com"><li>Facebook</li></a>
+                        <a href="https://instagram.com"><li>Instagram</li></a>
+                    </ul>
+                </nav>
+            </div>
+            <div class="footer-column3">
+                <nav>
+                    <ul>
+                        <h3>Kontakta oss</h3>
+                        <a href="mailto: webbkontakt.info@gmail.com">webbkontakt.info@gmail.com<li></li></a>
+                        <a href="https://facebook.com"><li>Facebook</li></a>
+                        <a href="https://facebook.com"><li>Boka tid</li></a>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="copy">&copy; webbkontakt 2025</div>
+    </footer>
+    <script src="script.js"></script>
+        <div class="scroll-down-arrow">
+        <div class="arrow arrow-1"></div>
+        <div class="arrow arrow-2"></div>
+        <div class="arrow arrow-3"></div>
+    </div>
+    <div id="cookie-overlay"></div>
+
+    <div id="cookie-banner" class="cookie-banner">
+        <p>Vi använder cookies för att förbättra din upplevelse.</p>
+        <button id="accept-all">Acceptera alla</button>
+        <button id="customize">Anpassa</button>
+    </div>
+
+    <div id="cookie-settings" class="cookie-settings" style="display: none;">
+        <p>Välj vilka cookies du godkänner:</p>
+        <label><input type="checkbox" id="essential" checked disabled> Nödvändiga (krävs)</label><br>
+        <label><input type="checkbox" id="analytics"> Analys</label><br>
+        <label><input type="checkbox" id="marketing"> Marknadsföring</label><br>
+        <button id="save-settings">Acceptera</button>
+    </div>
+    <button id="cookie-button" class="cookie-button">
+    <img src="https://cdn-icons-png.flaticon.com/512/1047/1047711.png" alt="Cookie" />
+    </button>
+</body>
+</html>

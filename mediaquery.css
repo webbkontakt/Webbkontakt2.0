@@ -1,0 +1,367 @@
+/* mediaquery.css */
+
+/* Mobilanpassning max bredd 768px */
+@media (max-width: 1000px) {
+  
+  .bakgrundssektion {
+    padding-top: 250px;
+  }
+  .bakgrund{
+    padding: 70px 0;
+  }
+
+  #myHeader {
+    padding: 0;
+    margin: 0;
+    flex-direction: row !important;
+    justify-content: space-between;
+    background-color: #0f2027;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    height: 70px !important;
+  }
+  .hamburgermeny {
+  display: block !important;
+  font-size: 30px;
+  background: none;
+  color: white;
+  cursor: pointer;
+  z-index: 1001;
+  position: absolute;
+  left: 15px;
+  top: 12px;
+  padding: 2px 8px;
+  z-index: 10;
+}
+
+ 
+  .logo img {
+    width: 160px;
+  }
+  .logo{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .skaffa{
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+  }
+  
+  #meny ul {
+    flex-direction: column;
+    gap: 15px;
+    background-color: #203a43;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 200px;
+    height: 100%;
+    padding: 0 !important;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 999;
+    display: flex;
+    align-items: flex-start;
+  }
+  .hem{
+    padding-top: 20px;
+  }
+
+  
+  #meny.open ul {
+    transform: translateX(0);
+  }
+
+  
+  #meny li {
+    font-size: 18px;
+    padding: 10px 20px;
+  }
+  #meny li:hover{
+    color: rgb(8, 7, 24);
+  }
+
+ 
+  #meny {
+    position: relative;
+  }
+
+  
+  .sprak-dropdown {
+    margin-right: 0;
+  }
+
+  .dropdown-knapp {
+    font-size: 14px;
+    padding: 8px 12px;
+    margin-right: 10px;
+  }
+
+  
+  h1 {
+    font-size: 36px;
+    margin-top: 60px;
+    text-align: center;
+  }
+
+  .stortext {
+    font-size: 40px;
+    text-align: center;
+  }
+
+  .welcome {
+    height: auto;
+    padding: 40px 40px;
+    line-height: 40px;
+  }
+
+  
+  .element1 {
+    flex-direction: column;
+    padding: 40px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .column1, .column2 {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .samtal {
+    width: 100%;
+    height: auto;
+  }
+  .element1 .column1 {
+      min-width: 0;        
+      width: 100%;         
+      text-align: center; 
+      height: auto;
+    }
+
+  
+  .social {
+    gap: 150px;
+    padding: 20px 0;
+    justify-content: center;
+  }
+  #bakgrund-social.bakgrund{
+    height: 50px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .social img {
+    width: 50px;
+  }
+
+ 
+  
+  .ref-footer {
+    margin: 0;
+    overflow: hidden;
+    flex-direction: column;
+    height: 920px;
+    justify-content: center;
+    align-items: center;
+    padding: 0 !important;
+    text-align: center;
+  }
+  .footer-columns{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    padding: 40px 0 40px 0;
+  }
+
+  .footer-column1, .footer-column2, .footer-column3 {
+    width: 100%;
+    line-height: 30px;
+  }
+  
+  .footer-column1 nav{
+    padding: 0 !important;
+  }
+
+  .footer-column2 ul{
+    padding: 0;
+  }
+  .footer-column2 nav{
+    padding: 0;
+  }
+  .footer-column3{
+    padding-bottom: 60px;
+  }
+  .footer-column1 h3, 
+  .footer-column2 h3, 
+  .footer-column3 h3{
+    color: rgb(58, 122, 158);
+  }
+
+  .copy {
+    margin-top: 20px;
+  }
+
+  
+  .erbjudanden {
+    width: 95%;
+    gap: 40px;
+    padding: 40px 10px;
+  }
+
+  .paket {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .erbjudande-column {
+    width: 60%;
+    height: auto;
+    margin: 0 auto;
+  }
+
+ 
+  .referenser-div, .referenser-div2 {
+    flex-direction: column;
+    height: auto;
+    width: 90%;
+    gap: 20px;
+    padding: 20px 10px;
+  }
+  .referenser-div2{
+    box-shadow: none;
+    border: 2px solid black;
+  }
+
+  .ref-text, .ref-column {
+    width: 100%;
+  }
+
+  .hands {
+    width: 80%;
+    margin: 0 auto 20px;
+  }
+
+
+  
+
+  .boka-knapp {
+    font-size: 20px;
+    display: block;
+  }
+  .boka{
+    border: none;
+    width: 150px;
+  }
+  li.boka{
+    margin: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 24px !important;
+  }
+  nav a:hover, .boka:hover, .boka li:hover{
+    border: none;
+    background-color: transparent;
+    
+  }
+
+
+  .scroll-down-arrow {
+    display: none;
+  }
+
+
+  p, li {
+    font-size: 16px;
+  }
+  .footer-column2{
+      padding-left: 0 !important;
+    } 
+    .logo{
+      padding: 0 !important;
+
+    }
+    .omoss-container {
+        flex-direction: column;
+    }
+
+    .omoss-column1, 
+    .omoss-text {
+        min-width: 100%;
+    }
+    .omoss{
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+
+
+@media (max-width: 1400px){
+    .ref-footer{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 100px;
+        padding: 50px 100p;
+    }
+    
+    .footer-column2 nav{
+        position: relative;
+        text-align: center;
+    }
+    #myHeader{
+      display: flex;
+      flex-direction: column;
+      height: 220px;
+    }
+    .logo{
+      padding-bottom: 20px;
+    }
+    .dropdown-knapp{
+      margin: 0;
+    }
+    #myHeader nav ul{
+      margin: 0;
+      padding: 0;
+    }
+    .ommoss-container{
+      height: 3500px;
+      position: relative;
+      overflow: visible;
+    }
+    .omoss {
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    align-items: center;
+    padding-top: 200px;
+  }
+  .element1{
+    height: auto;
+    overflow: visible;
+  }
+  .omoss-column1{
+    min-width: 300px;
+  }
+  
+}
+@media (max-width: 1399px){
+  .footer-columns{
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .ref-footer{
+    padding: 0;
+    padding-top: 50px;
+  }
+}
