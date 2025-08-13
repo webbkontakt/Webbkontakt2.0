@@ -120,7 +120,7 @@ nav a:hover{
 .dropdown-lista {
     display: none;
     position: absolute;
-    background-color: #444;
+    background-color: #0f2027;
     min-width: 120px;
     margin: 0;
     padding: 0;
@@ -136,7 +136,7 @@ nav a:hover{
 }
 
 .dropdown-lista li a:hover {
-  background-color: #555;
+  background-color: #44606d;
 }
 
 
@@ -175,6 +175,9 @@ h1{
 h2{
     color: white;
 
+}
+h3{
+    white-space: nowrap;
 }
 .welcome{
     display: flex;
@@ -234,9 +237,9 @@ h2{
     align-items: center;
     justify-content: center;
     margin: 0 auto;
-    padding: 100px 20px;
+    padding: 20px;
     height: auto;
-    min-height: 100vh;
+    min-height: 70vh;
     background-color:#182124 ;
     line-height: 30px;
 }
@@ -493,11 +496,12 @@ footer nav a{
     color: #babbc2;
     gap: 400px;
     width: 90%;
-    max-width: 1300px;
+    max-width: 1380px;
     justify-content: space-between;
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
+    text-align: center;
 }
 .ref-footer::before {
     content: "";
