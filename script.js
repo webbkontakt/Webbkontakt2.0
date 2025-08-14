@@ -74,6 +74,7 @@ const translations = {
     social: "Sociala medier",
     kontakt: "Kontakta oss",
     skaffa: "Skaffa din proffisionella hemsida hos oss",
+    skaffaboka: "Boka tid",
     element1h3: "Vi hjälper dig nå dina drömmar",
     element1: " Med vår hjälp kan er verksamhet synas för hela internet och dra in många besökare. Vi erbjuder skapandet av all kod från grunden, uppdatteringar av information, hög synlighet när kunder googlar efter detni erbjuder. Hjälp att annonsera och marknadsföra er hemsida kan vi också hjälpa till med vid behov.",
     h1tack: "Tack för din bokning! Vi återkommer snarast."
